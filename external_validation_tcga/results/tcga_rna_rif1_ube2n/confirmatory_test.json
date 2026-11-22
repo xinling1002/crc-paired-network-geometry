@@ -1,0 +1,76 @@
+{
+  "analysis": "TCGA paired RNA-only prespecified RIF1--UBE2N ORCO confirmation",
+  "edge": {
+    "gene_u": "RIF1",
+    "gene_v": "UBE2N",
+    "frozen_edge_index_zero_based": 506
+  },
+  "cohort": {
+    "normalization_pairs": 50,
+    "normalization_tissues": 100,
+    "analysis_patients": 38,
+    "n_MSI_H": 5,
+    "n_MSS": 33
+  },
+  "curvature": {
+    "definition": "ORCO weighted Ollivier--Ricci curvature",
+    "alpha": 0.0,
+    "transport": "exact Wasserstein-1 linear program",
+    "topology_nodes": 93,
+    "topology_edges": 640,
+    "node_weight": "exp(clip(robust_z(log2(CPM+1)),-3,3))",
+    "response": "kappa_tumor - kappa_normal"
+  },
+  "unadjusted": {
+    "mean_delta_MSI_H": -0.07719480047256846,
+    "sd_delta_MSI_H": 0.30435488999967614,
+    "mean_delta_MSS": 0.12262449270828339,
+    "sd_delta_MSS": 0.2020764527505097,
+    "raw_mean_difference_MSI_H_minus_MSS": -0.19981929318085184
+  },
+  "adjusted": {
+    "model_columns": [
+      "intercept",
+      "MSI_H",
+      "EO",
+      "project_READ",
+      "Tstage_T2",
+      "Tstage_T3",
+      "Tstage_T4"
+    ],
+    "dropped_columns": [],
+    "rank": 7,
+    "residual_dof": 31,
+    "beta_MSI_H": -0.22090110861137352,
+    "se_HC3": 0.1630312156761137,
+    "ci95_low_HC3": -0.5534054651651603,
+    "ci95_high_HC3": 0.11160324794241333,
+    "t_OLS": -1.93194041628139,
+    "permutation_strata": [
+      "TCGA-COAD|EO",
+      "TCGA-COAD|LO",
+      "TCGA-READ|EO",
+      "TCGA-READ|LO"
+    ],
+    "permutations": 10000,
+    "seed": 20260907,
+    "p_one_sided_prespecified_negative": 0.0420957904209579,
+    "p_two_sided": 0.08959104089591041,
+    "permuted_t_min": -3.8618429876624254,
+    "permuted_t_max": 5.045542367801928
+  },
+  "leave_one_out": {
+    "beta_min": -0.3325302118987965,
+    "beta_max": -0.11404663656652254,
+    "negative_direction_fraction": 1.0
+  },
+  "frozen_success_flags": {
+    "adjusted_beta_negative": true,
+    "one_sided_permutation_p_lt_0_05": true,
+    "hc3_ci_excludes_zero": false,
+    "loo_negative_direction_at_least_0_80": true
+  },
+  "frozen_success_criterion_met": false,
+  "interpretation_class": "directionally concordant but not confirmed",
+  "multiplicity": "No BH or maxT: exactly one prespecified edge was tested."
+}

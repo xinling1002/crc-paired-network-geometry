@@ -1,0 +1,2 @@
+﻿variant,modality,alpha,distance_mode,xlsx_sha256,reactome_sha256,nodes,edges,complete_pairs_used,dMMR_pairs,pMMR_pairs,permutations,seed,design_rank,residual_dof,design_columns,seed_incident_edges,radius1_induced_edges,BH_significant_edges,maxT_significant_edges
+integrated_orco_a0,integrated,0.0,orco,E29F1D45917345AFEB74A9A645ACAA48E8197E20AFD50D8F7B2AE4D2FF4303BC,A5ED8376D7DA82B0DBFC6F0D243B422B2635482025B74E434D3B9BE48CB55E5D,93,640,62,13,49,10000,20260820,7,55,intercept|dMMR|EO|Tstage_T1|Tstage_T2|Tstage_T3|Tstage_T4,15,17,27,1

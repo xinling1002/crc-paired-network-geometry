@@ -1,0 +1,170 @@
+﻿pathway_name,reactome_id,universe_93,n_DE_BH05,n_pathway_in_universe,n_pathway_DE,overlap_DE_genes,p_hypergeometric,q_BH
+ISG15 antiviral mechanism,R-HSA-1169408,93,7,5,4,ISG15|TRIM25|UBA7|UBE2L6,5.832066912798748e-05,0.009856193082629883
+Innate Immune System,R-HSA-168249,93,7,14,5,ISG15|MRE11|TRIM25|UBA7|UBE2L6,0.0006764921272600382,0.05553332266615713
+Antimicrobial mechanism of IFN-stimulated genes,R-HSA-1169410,93,7,9,4,ISG15|TRIM25|UBA7|UBE2L6,0.0013143981696131866,0.05553332266615713
+Interferon Signaling,R-HSA-913531,93,7,9,4,ISG15|TRIM25|UBA7|UBE2L6,0.0013143981696131866,0.05553332266615713
+PKR-mediated signaling,R-HSA-9833482,93,7,5,3,ISG15|TRIM25|UBE2L6,0.002519776161769953,0.08516843426782442
+Viral Infection Pathways,R-HSA-9824446,93,7,20,5,ISG15|MNAT1|TRIM25|UBA7|UBE2L6,0.004607689641214923,0.12303561118900641
+Immune System,R-HSA-168256,93,7,31,6,ISG15|MLH1|MRE11|TRIM25|UBA7|UBE2L6,0.005096149575876005,0.12303561118900641
+Cytokine Signaling in Immune system,R-HSA-1280215,93,7,13,4,ISG15|TRIM25|UBA7|UBE2L6,0.006644798900537651,0.12477455713231812
+Termination of translesion DNA synthesis,R-HSA-5656169,93,7,13,4,ISG15|TRIM25|UBA7|UBE2L6,0.006644798900537651,0.12477455713231812
+Infectious disease,R-HSA-5663205,93,7,22,5,ISG15|MNAT1|TRIM25|UBA7|UBE2L6,0.007484788149321776,0.12649291972353802
+Disease,R-HSA-1643685,93,7,49,7,ISG15|MLH1|MNAT1|MRE11|TRIM25|UBA7|UBE2L6,0.009067342983929453,0.1393073603894616
+Translesion synthesis by Y family DNA polymerases bypasses lesions on DNA template,R-HSA-110313,93,7,16,4,ISG15|TRIM25|UBA7|UBE2L6,0.015468404495348073,0.21784669664281872
+DNA Damage Bypass,R-HSA-73893,93,7,23,4,ISG15|TRIM25|UBA7|UBE2L6,0.060515023201403846,0.7866953016182501
+SARS-CoV-2 Infection,R-HSA-9694516,93,7,7,2,ISG15|TRIM25,0.08543047073958314,1.0
+DNA Repair,R-HSA-73894,93,7,68,7,ISG15|MLH1|MNAT1|MRE11|TRIM25|UBA7|UBE2L6,0.10233085704338842,1.0
+Dengue Virus Infection,R-HSA-9839923,93,7,8,2,TRIM25|UBA7,0.10966730520889648,1.0
+SARS-CoV Infections,R-HSA-9679506,93,7,8,2,ISG15|TRIM25,0.10966730520889648,1.0
+TP53 Regulates Transcription of DNA Repair Genes,R-HSA-6796648,93,7,8,2,MLH1|MNAT1,0.10966730520889648,1.0
+Antigen processing: Ubiquitination & Proteasome degradation,R-HSA-983168,93,7,9,2,UBA7|UBE2L6,0.13573717757925038,1.0
+Class I MHC mediated antigen processing & presentation,R-HSA-983169,93,7,9,2,UBA7|UBE2L6,0.13573717757925038,1.0
+Meiotic recombination,R-HSA-912446,93,7,10,2,MLH1|MRE11,0.1633200336139552,1.0
+Adaptive Immune System,R-HSA-1280218,93,7,20,3,MLH1|UBA7|UBE2L6,0.16739123195735411,1.0
+Meiosis,R-HSA-1500620,93,7,12,2,MLH1|MRE11,0.2218711231553488,1.0
+Reproduction,R-HSA-1474165,93,7,12,2,MLH1|MRE11,0.2218711231553488,1.0
+Transcriptional Regulation by TP53,R-HSA-3700989,93,7,26,3,MLH1|MNAT1|MRE11,0.3030045325289512,1.0
+Diseases of Mismatch Repair (MMR),R-HSA-5423599,93,7,5,1,MLH1,0.32989335668315134,1.0
+SARS-CoV-1 Infection,R-HSA-9678108,93,7,5,1,TRIM25,0.32989335668315134,1.0
+Sensing of DNA Double Strand Breaks,R-HSA-5693548,93,7,5,1,MRE11,0.32989335668315134,1.0
+Diseases of DNA repair,R-HSA-9675135,93,7,17,2,MLH1|MRE11,0.3769319587209845,1.0
+Deubiquitination,R-HSA-5688426,93,7,6,1,TRIM25,0.3831972942197188,1.0
+Formation of TC-NER Pre-Incision Complex,R-HSA-6781823,93,7,6,1,MNAT1,0.3831972942197188,1.0
+HDR through MMEJ (alt-NHEJ),R-HSA-5685939,93,7,6,1,MRE11,0.3831972942197188,1.0
+HIV Life Cycle,R-HSA-162587,93,7,6,1,MNAT1,0.3831972942197188,1.0
+G2/M Transition,R-HSA-69275,93,7,7,1,MNAT1,0.4328250981330748,1.0
+Mitotic G2-G2/M phases,R-HSA-453274,93,7,7,1,MNAT1,0.4328250981330748,1.0
+Somatic hypermutation of immunoglobulin genes by error-prone mismatch repair (MMR),R-HSA-9968295,93,7,7,1,MLH1,0.4328250981330748,1.0
+Defective HDR through Homologous Recombination Repair (HRR) due to PALB2 loss of BRCA1 binding function,R-HSA-9704331,93,7,8,1,MRE11,0.478990497122243,1.0
+Defective HDR through Homologous Recombination Repair (HRR) due to PALB2 loss of BRCA2/RAD51/RAD51C binding function,R-HSA-9704646,93,7,8,1,MRE11,0.478990497122243,1.0
+Defective homologous recombination repair (HRR) due to BRCA1 loss of function,R-HSA-9701192,93,7,8,1,MRE11,0.478990497122243,1.0
+Defective homologous recombination repair (HRR) due to PALB2 loss of function,R-HSA-9701193,93,7,8,1,MRE11,0.478990497122243,1.0
+Epigenetic regulation of gene expression,R-HSA-212165,93,7,8,1,MNAT1,0.478990497122243,1.0
+HIV Infection,R-HSA-162906,93,7,8,1,MNAT1,0.478990497122243,1.0
+Impaired BRCA2 binding to PALB2,R-HSA-9709603,93,7,8,1,MRE11,0.478990497122243,1.0
+Resolution of D-Loop Structures,R-HSA-5693537,93,7,8,1,MRE11,0.478990497122243,1.0
+Resolution of D-loop Structures through Holliday Junction Intermediates,R-HSA-5693568,93,7,8,1,MRE11,0.478990497122243,1.0
+Resolution of D-loop Structures through Synthesis-Dependent Strand Annealing (SDSA),R-HSA-5693554,93,7,8,1,MRE11,0.478990497122243,1.0
+Generic Transcription Pathway,R-HSA-212436,93,7,34,3,MLH1|MNAT1|MRE11,0.5058187999707456,1.0
+RNA Polymerase II Transcription,R-HSA-73857,93,7,34,3,MLH1|MNAT1|MRE11,0.5058187999707456,1.0
+Affinity selection of immunoglobulins,R-HSA-9938027,93,7,9,1,MLH1,0.5218971620651174,1.0
+DNA Damage/Telomere Stress Induced Senescence,R-HSA-2559586,93,7,9,1,MRE11,0.5218971620651174,1.0
+Immunoglobulin maturation,R-HSA-9938026,93,7,9,1,MLH1,0.5218971620651174,1.0
+Somatic hypermutation of immunoglobulin genes,R-HSA-9938024,93,7,9,1,MLH1,0.5218971620651174,1.0
+Gene expression (Transcription),R-HSA-74160,93,7,37,3,MLH1|MNAT1|MRE11,0.5801767474363578,1.0
+Cellular Senescence,R-HSA-2559583,93,7,11,1,MRE11,0.5987008308096766,1.0
+Cyclin A:Cdk2-associated events at S phase entry,R-HSA-69656,93,7,12,1,MNAT1,0.63295807696007,1.0
+Cyclin D associated events in G1,R-HSA-69231,93,7,12,1,MNAT1,0.63295807696007,1.0
+Cyclin E associated events during G1/S transition,R-HSA-69202,93,7,12,1,MNAT1,0.63295807696007,1.0
+Defective homologous recombination repair (HRR) due to BRCA2 loss of function,R-HSA-9701190,93,7,12,1,MRE11,0.63295807696007,1.0
+Diseases of DNA Double-Strand Break Repair,R-HSA-9675136,93,7,12,1,MRE11,0.63295807696007,1.0
+G1 Phase,R-HSA-69236,93,7,12,1,MNAT1,0.63295807696007,1.0
+Homologous DNA Pairing and Strand Exchange,R-HSA-5693579,93,7,12,1,MRE11,0.63295807696007,1.0
+Impaired BRCA2 binding to RAD51,R-HSA-9709570,93,7,12,1,MRE11,0.63295807696007,1.0
+Presynaptic phase of homologous DNA pairing and strand exchange,R-HSA-5693616,93,7,12,1,MRE11,0.63295807696007,1.0
+Mismatch repair (MMR) directed by MSH2:MSH3 (MutSbeta),R-HSA-5358606,93,7,13,1,MLH1,0.6646777493215454,1.0
+Mismatch repair (MMR) directed by MSH2:MSH6 (MutSalpha),R-HSA-5358565,93,7,13,1,MLH1,0.6646777493215454,1.0
+Dual incision in TC-NER,R-HSA-6782135,93,7,14,1,MNAT1,0.6940184462559102,1.0
+Formation of Incision Complex in GG-NER,R-HSA-5696395,93,7,14,1,MNAT1,0.6940184462559102,1.0
+HDR through Single Strand Annealing (SSA),R-HSA-5685938,93,7,14,1,MRE11,0.6940184462559102,1.0
+Mismatch Repair,R-HSA-5358508,93,7,14,1,MLH1,0.6940184462559102,1.0
+Regulation of TP53 Activity through Phosphorylation,R-HSA-6804756,93,7,14,1,MRE11,0.6940184462559102,1.0
+Regulation of TP53 Activity,R-HSA-5633007,93,7,15,1,MRE11,0.7211307358281716,1.0
+Nonhomologous End-Joining (NHEJ),R-HSA-5693571,93,7,16,1,MRE11,0.7461574646641047,1.0
+Metabolism of proteins,R-HSA-392499,93,7,32,2,TRIM25|UBE2L6,0.7663953047441079,1.0
+Gap-filling DNA repair synthesis and ligation in TC-NER,R-HSA-6782210,93,7,17,1,MNAT1,0.7692340587855497,1.0
+HDR through Homologous Recombination (HRR),R-HSA-5685942,93,7,17,1,MRE11,0.7692340587855497,1.0
+Transcription-Coupled Nucleotide Excision Repair (TC-NER),R-HSA-6781827,93,7,17,1,MNAT1,0.7692340587855497,1.0
+G2/M DNA damage checkpoint,R-HSA-69473,93,7,21,1,MRE11,0.8445040729976552,1.0
+Global Genome Nucleotide Excision Repair (GG-NER),R-HSA-5696399,93,7,22,1,MNAT1,0.8596217325673275,1.0
+Nucleotide Excision Repair,R-HSA-5696398,93,7,22,1,MNAT1,0.8596217325673275,1.0
+Processing of DNA double-strand break ends,R-HSA-5693607,93,7,22,1,MRE11,0.8596217325673275,1.0
+Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks,R-HSA-5693565,93,7,22,1,MRE11,0.8596217325673275,1.0
+Cellular responses to stress,R-HSA-2262752,93,7,23,1,MRE11,0.8734618434409713,1.0
+Cellular responses to stimuli,R-HSA-8953897,93,7,24,1,MRE11,0.8861156590968742,1.0
+Cell Cycle,R-HSA-1640170,93,7,55,3,MLH1|MNAT1|MRE11,0.9039605402919305,1.0
+DNA Double Strand Break Response,R-HSA-5693606,93,7,26,1,MRE11,0.9082032017699015,1.0
+G1/S Transition,R-HSA-69206,93,7,26,1,MNAT1,0.9082032017699015,1.0
+Mitotic G1 phase and G1/S transition,R-HSA-453279,93,7,27,1,MNAT1,0.9177939120327476,1.0
+G2/M Checkpoints,R-HSA-69481,93,7,28,1,MRE11,0.9265127395444259,1.0
+HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA),R-HSA-5693567,93,7,29,1,MRE11,0.9344267522088724,1.0
+Post-translational protein modification,R-HSA-597592,93,7,31,1,TRIM25,0.9480878454986906,1.0
+Homology Directed Repair,R-HSA-5693538,93,7,32,1,MRE11,0.9539488952004513,1.0
+Cell Cycle Checkpoints,R-HSA-69620,93,7,33,1,MRE11,0.9592334482102356,1.0
+S Phase,R-HSA-69242,93,7,34,1,MNAT1,0.9639895459190415,1.0
+"Cell Cycle, Mitotic",R-HSA-69278,93,7,38,1,MNAT1,0.9785797115940037,1.0
+DNA Double-Strand Break Repair,R-HSA-5693532,93,7,48,1,MRE11,0.9952098977694914,1.0
+Activation of ATR in response to replication stress,R-HSA-176187,93,7,11,0,,1.0,1.0
+Activation of the pre-replicative complex,R-HSA-68962,93,7,14,0,,1.0,1.0
+Assembly of the pre-replicative complex,R-HSA-68867,93,7,7,0,,1.0,1.0
+Autophagy,R-HSA-9612973,93,7,5,0,,1.0,1.0
+Base Excision Repair,R-HSA-73884,93,7,15,0,,1.0,1.0
+Cellular response to chemical stress,R-HSA-9711123,93,7,7,0,,1.0,1.0
+Cellular response to heat stress,R-HSA-3371556,93,7,7,0,,1.0,1.0
+Chromatin organization,R-HSA-4839726,93,7,7,0,,1.0,1.0
+Chromosome Maintenance,R-HSA-73886,93,7,18,0,,1.0,1.0
+Co-inhibition by PD-1,R-HSA-389948,93,7,5,0,,1.0,1.0
+DNA Replication,R-HSA-69306,93,7,27,0,,1.0,1.0
+DNA Replication Pre-Initiation,R-HSA-69002,93,7,15,0,,1.0,1.0
+DNA strand elongation,R-HSA-69190,93,7,21,0,,1.0,1.0
+Defective pyroptosis,R-HSA-9710421,93,7,5,0,,1.0,1.0
+Dengue Virus Genome Translation and Replication,R-HSA-9918487,93,7,5,0,,1.0,1.0
+Developmental Biology,R-HSA-1266738,93,7,14,0,,1.0,1.0
+Diseases of programmed cell death,R-HSA-9645723,93,7,5,0,,1.0,1.0
+Diseases of signal transduction by growth factor receptors and second messengers,R-HSA-5663202,93,7,9,0,,1.0,1.0
+Dual Incision in GG-NER,R-HSA-5696400,93,7,12,0,,1.0,1.0
+E2F mediated regulation of DNA replication,R-HSA-113510,93,7,6,0,,1.0,1.0
+E3 ubiquitin ligases ubiquitinate target proteins,R-HSA-8866654,93,7,8,0,,1.0,1.0
+ESR-mediated signaling,R-HSA-8939211,93,7,5,0,,1.0,1.0
+Extension of Telomeres,R-HSA-180786,93,7,17,0,,1.0,1.0
+Fanconi Anemia Pathway,R-HSA-6783310,93,7,5,0,,1.0,1.0
+G0 and Early G1,R-HSA-1538133,93,7,5,0,,1.0,1.0
+G1/S DNA Damage Checkpoints,R-HSA-69615,93,7,8,0,,1.0,1.0
+G1/S-Specific Transcription,R-HSA-69205,93,7,5,0,,1.0,1.0
+Gap-filling DNA repair synthesis and ligation in GG-NER,R-HSA-5696397,93,7,11,0,,1.0,1.0
+Inhibition of replication initiation of damaged DNA by RB1/E2F1,R-HSA-113501,93,7,6,0,,1.0,1.0
+Interleukin-1 family signaling,R-HSA-446652,93,7,6,0,,1.0,1.0
+Interleukin-1 signaling,R-HSA-9020702,93,7,5,0,,1.0,1.0
+KEAP1-NFE2L2 pathway,R-HSA-9755511,93,7,7,0,,1.0,1.0
+Lagging Strand Synthesis,R-HSA-69186,93,7,15,0,,1.0,1.0
+Leading Strand Synthesis,R-HSA-69109,93,7,9,0,,1.0,1.0
+MITF-M-regulated melanocyte development,R-HSA-9730414,93,7,6,0,,1.0,1.0
+Macroautophagy,R-HSA-1632852,93,7,5,0,,1.0,1.0
+Neddylation,R-HSA-8951664,93,7,11,0,,1.0,1.0
+Orc1 removal from chromatin,R-HSA-68949,93,7,10,0,,1.0,1.0
+PCNA-Dependent Long Patch Base Excision Repair,R-HSA-5651801,93,7,12,0,,1.0,1.0
+Polymerase switching,R-HSA-69091,93,7,9,0,,1.0,1.0
+Polymerase switching on the C-strand of the telomere,R-HSA-174411,93,7,9,0,,1.0,1.0
+Processive synthesis on the C-strand of the telomere,R-HSA-174414,93,7,12,0,,1.0,1.0
+Processive synthesis on the lagging strand,R-HSA-69183,93,7,15,0,,1.0,1.0
+Protein ubiquitination,R-HSA-8852135,93,7,8,0,,1.0,1.0
+Recognition of DNA damage by PCNA-containing replication complex,R-HSA-110314,93,7,15,0,,1.0,1.0
+Regulation of HSF1-mediated heat shock response,R-HSA-3371453,93,7,6,0,,1.0,1.0
+Regulation of PD-L1(CD274) expression,R-HSA-9909648,93,7,5,0,,1.0,1.0
+Regulation of T cell activation by CD28 family,R-HSA-388841,93,7,5,0,,1.0,1.0
+Removal of the Flap Intermediate,R-HSA-69166,93,7,14,0,,1.0,1.0
+Removal of the Flap Intermediate from the C-strand,R-HSA-174437,93,7,11,0,,1.0,1.0
+Resolution of AP sites via the multiple-nucleotide patch replacement pathway,R-HSA-110373,93,7,12,0,,1.0,1.0
+Resolution of Abasic Sites (AP sites),R-HSA-73933,93,7,14,0,,1.0,1.0
+SCF(Skp2)-mediated degradation of p27/p21,R-HSA-187577,93,7,5,0,,1.0,1.0
+SUMO E3 ligases SUMOylate target proteins,R-HSA-3108232,93,7,10,0,,1.0,1.0
+SUMOylation,R-HSA-2990846,93,7,10,0,,1.0,1.0
+SUMOylation of DNA damage response and repair proteins,R-HSA-3108214,93,7,7,0,,1.0,1.0
+Selective autophagy,R-HSA-9663891,93,7,5,0,,1.0,1.0
+Signal Transduction,R-HSA-162582,93,7,16,0,,1.0,1.0
+Signaling by ALK fusions and activated point mutants,R-HSA-9725370,93,7,6,0,,1.0,1.0
+Signaling by ALK in cancer,R-HSA-9700206,93,7,6,0,,1.0,1.0
+Signaling by Interleukins,R-HSA-449147,93,7,6,0,,1.0,1.0
+Signaling by NOTCH,R-HSA-157118,93,7,5,0,,1.0,1.0
+Signaling by Nuclear Receptors,R-HSA-9006931,93,7,6,0,,1.0,1.0
+Signaling by WNT,R-HSA-195721,93,7,5,0,,1.0,1.0
+Switching of origins to a post-replicative state,R-HSA-69052,93,7,10,0,,1.0,1.0
+Synthesis of DNA,R-HSA-69239,93,7,25,0,,1.0,1.0
+TP53 Regulates Transcription of Cell Cycle Genes,R-HSA-6791312,93,7,6,0,,1.0,1.0
+Telomere C-strand (Lagging Strand) Synthesis,R-HSA-174417,93,7,16,0,,1.0,1.0
+Telomere Maintenance,R-HSA-157579,93,7,18,0,,1.0,1.0
+Transcriptional regulation by RUNX2,R-HSA-8878166,93,7,5,0,,1.0,1.0
+Translesion Synthesis by POLH,R-HSA-110320,93,7,7,0,,1.0,1.0
+Unwinding of DNA,R-HSA-176974,93,7,6,0,,1.0,1.0
+p53-Dependent G1 DNA Damage Response,R-HSA-69563,93,7,5,0,,1.0,1.0
+p53-Dependent G1/S DNA damage checkpoint,R-HSA-69580,93,7,5,0,,1.0,1.0
